@@ -22,9 +22,10 @@ div{
     flex-direction: column;
     justify-content: space-evenly;
     align-items: center;
-    width: 31%;
-    border: 3px solid black;
-    border-radius: 10px;
+    width: 500px;
+    height: 500px;
+    box-shadow: 1px 2px 5px 3px rgb(119, 140, 140);
+    border-radius: 50%;
     
 }
 .ns{
@@ -32,7 +33,7 @@ width: 300px;
 height: 300px;
 clip-path: polygon(50% 100%, 0 0, 100% 0%);
 text-align: center;
-border: red solid 40px;
+border: darkcyan solid 40px;
 
 
 }
@@ -54,7 +55,9 @@ border: red solid 40px;
 .nw{
     display: flex;
     flex-direction: column;
-    width: 100%;
+    width: 450px;
+    height: 450px;
+
 }
 
 

@@ -16,6 +16,24 @@ nav{
     background-color: darkblue;
     height: 60px;
 }
+.cc{
+    width: 100px;
+}
+nav h1{
+    width: 10ch;
+       
+    
+    text-wrap: nowrap;
+    overflow: hidden;
+        animation: we 2s steps(20) infinite alternate-reverse;
+}
+@keyframes we{
+    from{
+        width: 4px;
+    }
+
+}
+
 a{
     text-decoration: none;
     color: white;
@@ -55,16 +73,17 @@ a:active{
     z-index: 0;
 }
 .nh{
-    background-color: white;
+    background-color: rgb(250, 248, 248);
     width: 31%;
     height: 350px;
-    border-radius: 8px;
+    border-radius: 15px;
     padding: 25px;
+    box-shadow: 1px 2px 5px 3px rgb(170, 168, 168);
     text-align: center;
     overflow: hidden;
     position: relative;
     z-index: 1;
-    border: 3px solid black;
+    
     
     transition: 1s;
     overflow: hidden;
